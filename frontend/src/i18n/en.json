@@ -1,0 +1,17 @@
+{
+   "title" :"Maswada AI",
+   "smartNotes":"Smart Notes With AI",
+   "notes" :"My Notes",
+   "search" :"Search Notes",
+   "create" :"Create Note",
+   "back" :"Back",
+   "delete" : "Delete Note" ,
+   "translate":"Translate",
+   "summarize":"Summarize",
+   "change": "Change Tone",
+  "comedy": "Comedy",
+   "formal":"Formal",
+   "casual":"Casual"
+
+    
+}
